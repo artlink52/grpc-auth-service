@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package auth;
 
-option go_package = "sso.v1;sso";
+option go_package = "github.com/artlink52/grpc-auth-service/protos/gen/go/sso;sso";
 
 service Auth {
     rpc Register (RegisterRequest) returns (RegisterResponse);
